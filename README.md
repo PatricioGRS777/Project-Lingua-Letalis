@@ -4,7 +4,7 @@
 
 Videojuego desarrollado para la Game Jam San Antonio 2026.
 
-Development Status: Pre-Production
+Development Status: Production
 
 ---
 
