@@ -9,6 +9,8 @@ enum class EDebateState : uint8
 {
     EDS_None UMETA(DisplayName = "None"),
     EDS_Introduction UMETA(DisplayName = "Introduciont"),
+    EDS_DebateTopic UMETA(DisplayName = "Debate Topic"),
+    EDS_ChooseParticipant UMETA(DisplayName = "Choose Participant"),
     EDS_InitialThesis UMETA(DisplayName = "Initial Theiss"),
     EDS_Argumentation UMETA(DisplayName = "Argumentation"),
     EDS_AwaitingResponse UMETA(DisplayName = "Awaiting Reponse"),
